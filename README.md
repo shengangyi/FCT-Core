@@ -6,7 +6,6 @@ The development and practical deployment of robot system follows a collaborative
 
 <a href="https://www.densetsuko.co.jp/business/technology-development/">
 
-<strong>🔗 Reference: Technology Development & Open Innovation</strong>
 
 <em>NIPPON DENSETSU KOGYO CO., LTD. — Technology Development</em>
 
